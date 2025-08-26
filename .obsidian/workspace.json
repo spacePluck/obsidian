@@ -1,0 +1,244 @@
+{
+  "main": {
+    "id": "2513dff81b99b1d8",
+    "type": "split",
+    "children": [
+      {
+        "id": "c930c1f76e7633fb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1470caae0617f5a1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "네임드/작업 내역 정리.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "작업 내역 정리"
+            }
+          },
+          {
+            "id": "6fc6b45dca789fbe",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "칼가는곳/설정.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "설정"
+            }
+          },
+          {
+            "id": "400a51b285fffcc4",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "그래프 뷰"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2028aa336f7d1792",
+    "type": "split",
+    "children": [
+      {
+        "id": "32ea7ce64bdba05e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d5f54ddc34439c41",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "파일 탐색기"
+            }
+          },
+          {
+            "id": "a4c19abbdc31a670",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "검색"
+            }
+          },
+          {
+            "id": "941ecfe6eead5e74",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "북마크"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "1a714669666cf745",
+    "type": "split",
+    "children": [
+      {
+        "id": "081c6c1163ad8a9a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "038a63ae58a1ff62",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "무제 1.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "무제 1 의 백링크"
+            }
+          },
+          {
+            "id": "cd0490dfa47caaee",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "무제 1.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "무제 1 의 나가는 링크"
+            }
+          },
+          {
+            "id": "fee17ab7b22adcda",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "태그"
+            }
+          },
+          {
+            "id": "7229ec758c8af954",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "개요"
+            }
+          },
+          {
+            "id": "8f5a284e5f882d82",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          },
+          {
+            "id": "dcb52bbf6097bb1d",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 649.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:새 베이스 생성하기": false,
+      "switcher:빠른 전환기 열기": false,
+      "graph:그래프 뷰 열기": false,
+      "canvas:새 캔버스 만들기": false,
+      "daily-notes:오늘의 일일 노트 열기": false,
+      "templates:템플릿 삽입": false,
+      "command-palette:명령어 팔레트 열기": false,
+      "obsidian-kanban:새 보드 만들기": false,
+      "obsidian-git:Open Git source control": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "400a51b285fffcc4",
+  "lastOpenFiles": [
+    "칼가는곳/정의서.md",
+    "칼가는곳/설정.md",
+    "칼가는곳/2025-07-05 회의.md",
+    "무제.base",
+    "네임드/작업 내역 정리.md",
+    "Excalidraw/Drawing 2025-08-20 17.19.38.excalidraw.md",
+    "무제.canvas",
+    "Excalidraw",
+    "이름 없는 보드.md",
+    "무제 1.canvas",
+    "2025-08-20.md",
+    "드라이빙존/url.md",
+    "무제 2.md",
+    "무제 3.md",
+    "드라이빙존/무제 1.md",
+    "드라이빙존/무제.md",
+    "드라이빙존/드라이빙존 미션 시스템 기획서.md",
+    "드라이빙존",
+    "18일 미팅.md",
+    "데일시스템",
+    "칼가는곳",
+    "네임드"
+  ]
+}
